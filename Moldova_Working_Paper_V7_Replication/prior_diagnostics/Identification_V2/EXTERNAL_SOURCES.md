@@ -1,5 +1,0 @@
-# New external literature and evidence
-- World Bank, Rapid Assessment of the Horticulture Industry in Moldova, para. 72–74, PDF p. 33. https://documents1.worldbank.org/curated/en/396621500264036807/pdf/117436-WP-P124627-PUBLIC-RapidAssessmentoftheHorticultureIndurstryinMoldova.pdf#page=33
-- World Bank, Moldova Trade Study: Competitiveness in Moldova's Agricultural Sector, PDF p. 10. https://documents1.worldbank.org/curated/en/778601467989461212/pdf/103997-REPF-Moldova-Trade-Study-Competitiveness-in-Moldovas-Agricultural-Sector.pdf#page=10
-- OECD (2024), Trade impacts of economic coercion, OECD Trade Policy Paper No. 281, pp. 7, 10. https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/05/trade-impacts-of-economic-coercion_044bdb0a/d4ab39b9-en.pdf
-- UN Comtrade API documentation. https://comtrade.un.org/en/api-docs ; https://uncomtrade.org/docs/un-comtrade-api/ . Preview limited to 500 records per response. Prior retrieval of monthly preview failed; current direct World Bank WITS historical 2013–15 table access also failed. No new international numeric observations have been acquired.
