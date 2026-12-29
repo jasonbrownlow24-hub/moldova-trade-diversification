@@ -1,0 +1,10 @@
+source,locator,url
+GAIN2010_T5,Table 5,https://apps.fas.usda.gov/newgainapi/api/report/downloadreportbyfilename?filename=Fresh+Deciduous+Fruit+Annual_Moscow+ATO_Russian+Federation_11-1-2010.pdf
+GAIN2010_T10,Table 10,https://apps.fas.usda.gov/newgainapi/api/report/downloadreportbyfilename?filename=Fresh+Deciduous+Fruit+Annual_Moscow+ATO_Russian+Federation_11-1-2010.pdf
+GAIN2011_T3,Table 3,https://apps.fas.usda.gov/newgainapi/api/report/downloadreportbyfilename?filename=Fresh+Deciduous+Fruit+Annual_Moscow+ATO_Russian+Federation_10-26-2011.pdf
+GAIN2011_T9,Table 9,https://apps.fas.usda.gov/newgainapi/api/report/downloadreportbyfilename?filename=Fresh+Deciduous+Fruit+Annual_Moscow+ATO_Russian+Federation_10-26-2011.pdf
+GAIN2013_T5,Table 5,https://apps.fas.usda.gov/newgainapi/api/report/downloadreportbyfilename?filename=Fresh+Deciduous+Fruit+Annual_Moscow+ATO_Russian+Federation_12-2-2013.pdf
+GAIN2013_T11,Table 11,https://apps.fas.usda.gov/newgainapi/api/report/downloadreportbyfilename?filename=Fresh+Deciduous+Fruit+Annual_Moscow+ATO_Russian+Federation_12-2-2013.pdf
+GAIN2015_T2,Table 2,https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Fresh+Deciduous+Fruit+Annual_St.+Petersburg_Russian+Federation_11-25-2015.pdf
+GAIN2016_T1,Table 1,https://apps.fas.usda.gov/newgainapi/api/report/downloadreportbyfilename?filename=Fresh+Deciduous+Fruit+Annual_Moscow+ATO_Russian+Federation_11-22-2016.pdf
+GAIN2016_T7,Table 7,https://apps.fas.usda.gov/newgainapi/api/report/downloadreportbyfilename?filename=Fresh+Deciduous+Fruit+Annual_Moscow+ATO_Russian+Federation_11-22-2016.pdf

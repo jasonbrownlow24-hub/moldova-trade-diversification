@@ -1,0 +1,22 @@
+hs4,product,provisional_status,possible_ban_onset,duty_under_decree_736,duty_month,eligible_as_clean_control,scope_note,source_ids
+0808,Apples pears quinces,later_treated,2014-07,yes,2014-09,no_pending_verification,"Fresh fruit ban, exact scope within heading needs verification.",IMF;OSW;OSW_JUL;DECREE_736;NBM
+0809,Stone fruit,later_treated,2014-07,yes,2014-09,no_pending_verification,"Fresh fruit ban, exact scope within heading needs verification.",IMF;OSW;OSW_JUL;DECREE_736;NBM
+1904,Cereal preparations,candidate_only,,not_listed,,no_pending_verification,No direct restriction identified in sources reviewed; not verified untreated.,IMF;OSW;DECREE_736;NBM
+1905,Bakery products,candidate_only,,not_listed,,no_pending_verification,No direct restriction identified in sources reviewed; not verified untreated.,IMF;OSW;DECREE_736;NBM
+2001,Vinegar-preserved vegetables and fruit,possible_later_treated,2014-07?,not_listed,,no_pending_verification,Canned fruit/vegetable ban plausibly overlaps this heading; exact subheadings not established.,IMF;OSW;OSW_JUL;DECREE_736;NBM
+2002,Preserved tomatoes,possible_later_treated,2014-07?,not_listed,,no_pending_verification,Canned fruit/vegetable ban plausibly overlaps this heading; exact subheadings not established.,IMF;OSW;OSW_JUL;DECREE_736;NBM
+2005,Other preserved vegetables,possible_later_treated,2014-07?,yes,2014-09,no_pending_verification,Canned fruit/vegetable ban plausibly overlaps this heading; exact subheadings not established.,IMF;OSW;OSW_JUL;DECREE_736;NBM
+2007,Jams and purees,possible_later_treated,2014-07?,not_listed,,no_pending_verification,Canned fruit/vegetable ban plausibly overlaps this heading; exact subheadings not established.,IMF;OSW;OSW_JUL;DECREE_736;NBM
+2008,Other preserved fruit and nuts,possible_later_treated,2014-07?,not_listed,,no_pending_verification,Canned fruit/vegetable ban plausibly overlaps this heading; exact subheadings not established.,IMF;OSW;OSW_JUL;DECREE_736;NBM
+2009,Fruit and vegetable juices,possible_later_treated,2014-07?,not_listed,,no_pending_verification,Canned fruit/vegetable ban plausibly overlaps this heading; exact subheadings not established.,IMF;OSW;OSW_JUL;DECREE_736;NBM
+2103,Sauces and seasonings,candidate_only,,not_listed,,no_pending_verification,No direct restriction identified in sources reviewed; not verified untreated.,IMF;OSW;DECREE_736;NBM
+2106,Other food preparations,candidate_only,,not_listed,,no_pending_verification,No direct restriction identified in sources reviewed; not verified untreated.,IMF;OSW;DECREE_736;NBM
+2201,Unsweetened water,candidate_only,,not_listed,,no_pending_verification,No direct restriction identified in sources reviewed; not verified untreated.,IMF;OSW;DECREE_736;NBM
+2202,Soft drinks,candidate_only,,not_listed,,no_pending_verification,No direct restriction identified in sources reviewed; not verified untreated.,IMF;OSW;DECREE_736;NBM
+2203,Beer,ambiguous,,yes,2014-09,no_pending_verification,Alcohol-related heading or downstream wine input; early ban or spillover scope needs review.,IMF;OSW;DECREE_736;NBM
+2204,Grape wine and must,primary_treated,2013-09,yes,2014-09,no_pending_verification,"Wine and wine products; broad heading, includes must and possible exceptions; no exact HS6 ban mapping.",IMF;OSW;DECREE_736;NBM
+2205,Vermouth,ambiguous,,not_listed,,no_pending_verification,Alcohol-related heading or downstream wine input; early ban or spillover scope needs review.,IMF;OSW;DECREE_736;NBM
+2206,Other fermented drinks,ambiguous,,not_listed,,no_pending_verification,Alcohol-related heading or downstream wine input; early ban or spillover scope needs review.,IMF;OSW;DECREE_736;NBM
+2207,High-strength ethyl alcohol,ambiguous,,not_listed,,no_pending_verification,Alcohol-related heading or downstream wine input; early ban or spillover scope needs review.,IMF;OSW;DECREE_736;NBM
+2208,Spirits and low-strength ethyl alcohol,possible_early_treated,2013-09?,yes,2014-09,no_pending_verification,Spirits potentially covered by broader alcoholic beverage ban; scope not confirmed.,IMF;OSW;DECREE_736;NBM
+2209,Vinegar,ambiguous,,not_listed,,no_pending_verification,Alcohol-related heading or downstream wine input; early ban or spillover scope needs review.,IMF;OSW;DECREE_736;NBM
