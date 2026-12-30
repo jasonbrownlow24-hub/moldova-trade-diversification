@@ -42,5 +42,3 @@ Run from the archive root with Python 3, pandas, numpy, scipy and matplotlib:
 5. Narrow-product apple/plum evidence is added, along with pre-restriction shipment seasonality. Perishability, preferential access, standards and composition are hypotheses, not causally separated.
 6. Triple difference is moved to the appendix; historical supplier shifts and conditional increment and level comparisons are restored. Larger cross-exporter panel remains unacquired.
 7. Literature is expanded and the new references verified against published source pages.
-
-The archive is for independent author review. AI-assisted analysis and drafting must be verified and disclosure requirements checked before submission.
