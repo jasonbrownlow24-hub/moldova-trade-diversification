@@ -1,4 +1,4 @@
-# Moldova Working Paper V7 — replication and review archive
+# Moldova Working Paper First Draft — replication and review archive
 
 Run from the archive root with Python 3, pandas, numpy, scipy and matplotlib:
 1. `python analyze.py` regenerates the main tables and figures from the archived original NBS extraction and long panel. It independently checks all 60,900 raw value/quantity records against the existing panel. The shift-share results and the order-sensitivity calculations are regenerated in this script. 
